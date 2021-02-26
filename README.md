@@ -4,7 +4,7 @@ This repo contains two notebooks explaining different machine learning technique
 
 Notebook [Scaling & HyperparamterTuning](1_Scaling_HyperparameterTuning.ipynb) will show you two differnt ways to scale your data and tune the hyperparamters of your models. 
 
-As the title already implies the notebook [Piplines](2_Piplines.ipynb) contains a brief explanation
+As the title already implies the notebook [Piplines](2_Pipelines.ipynb) contains a brief explanation
 on how to build a preprocessing pipeline and include it in a grid search for the titanic dataset.
 
 In the notebook [Exercise_Machine_Learning](Exercise_Machine_Learning.ipynb) you will have the chance to practice what you have seen in the previous notebooks. 
@@ -16,7 +16,7 @@ Please work together as **Pair-Programmers** through all the notebooks
 in this particular order:
 
 1. [Scaling & HyperparamterTuning](1_Scaling_HyperparameterTuning.ipynb)
-2. [Piplines](2_Piplines.ipynb)
+2. [Piplines](2_Pipelines.ipynb)
 3. [Machine Learning Exercise](3_Exercise_Machine_Learning.ipynb)
 
 
