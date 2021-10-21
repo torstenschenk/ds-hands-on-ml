@@ -19,3 +19,16 @@ in this particular order:
 ## Environment
 
 Use the requirements file in this repo to create a new environment for this task. 
+
+## Setup
+
+For this purpose you use following commands:
+
+```Bash
+pyenv local 3.9.4
+python -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+pip install -r requirements.txt
+```
+
