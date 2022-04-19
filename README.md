@@ -25,7 +25,7 @@ Use the requirements file in this repo to create a new environment for this task
 For this purpose you use following commands:
 
 ```Bash
-pyenv local 3.9.4
+pyenv local 3.9.8
 python -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
