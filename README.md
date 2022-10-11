@@ -12,7 +12,7 @@ In the notebook [Exercise_Machine_Learning](Exercise_Machine_Learning.ipynb) you
 Please work together as **Pair-Programmers** through all the notebooks
 in this particular order:
 
-1. [Scaling & Hyperparameter Tuning](1_Scaling_HyperparameterTuning.ipynb)
+1. [Scaling & Hyperparameter Tuning](1_Scaling_Hyperparameter_Tuning.ipynb)
 2. [Machine Learning Exercise](2_Exercise_Machine_Learning.ipynb)
 
 
