@@ -1,24 +1,16 @@
 # Hands on Machine Learning
 
-This repo contains a notebooks explaining different machine learning techniques every Data Scientist should know. 
+This repo contains notebooks explaining different machine learning techniques every Data Scientist should know. 
 
-Notebook [Scaling & Hyperparameter Tuning](1_Scaling_Hyperparameter_Tuning.ipynb) will show you two different ways to scale your data and tune the hyperparameter of your models. 
+Notebook [Scaling & Hyperparameter Tuning](1_Scaling_Hyperparameter_Tuning.ipynb) will show you two different ways to scale your data and tune the hyperparameter of your models. Furthermore it will introduce the concept of cross-validation. 
 
-In the notebook [Exercise_Machine_Learning](Exercise_Machine_Learning.ipynb) you will have the chance to practice what you have seen in the previous notebooks. 
-
-
-## The way to success:
-
-Please work together as **Pair-Programmers** through all the notebooks
-in this particular order:
-
-1. [Scaling & Hyperparameter Tuning](1_Scaling_Hyperparameter_Tuning.ipynb)
-2. [Machine Learning Exercise](2_Exercise_Machine_Learning.ipynb)
+In the notebook [Exercise_Machine_Learning](2_Exercise_Machine_Learning.ipynb) you will have the chance to practice what you have seen in the previous notebooks, but first you will need to download the data from the database.
 
 
 ## Environment
 
 Use the requirements file in this repo to create a new environment for this task. 
+
 
 ## Setup
 
