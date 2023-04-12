@@ -134,6 +134,7 @@ data/
 
 # Mac Stuff
 .DS_Store
+__MACOSX/
 
 # vscode Stuff
 .vscode
