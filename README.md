@@ -2,27 +2,6 @@
 
 This repo contains notebooks explaining different machine learning techniques every Data Scientist should know. 
 
-Notebook [Scaling & Hyperparameter Tuning](1_Scaling_Hyperparameter_Tuning.ipynb) will show you two different ways to scale your data and tune the hyperparameter of your models. Furthermore it will introduce the concept of cross-validation. 
-
-In the notebook [Exercise_Machine_Learning](2_Exercise_Machine_Learning.ipynb) you will have the chance to practice what you have seen in the previous notebooks, but first you will need to download the data from the database.
-
-
-## Environment
-
-Use the requirements file in this repo to create a new environment for this task. 
-
-
-## Setup
-
-For this purpose you use following commands:
-
-```Bash
-pyenv local 3.11.3
-python -m venv .venv
-source .venv/bin/activate
-pip install --upgrade pip
-pip install -r requirements.txt
-```
-
-*Note: If there are errors during environment setup, try removing the versions from the failing packages in the requirements file.*
-
+---
+## Solution
+If you need inspiration or want to check out one possible solution you can have a look at the [solution notebook](2_Exercise_Machine_Learning.ipynb).
