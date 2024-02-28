@@ -1,3 +1,4 @@
+[![Shipping files](https://github.com/neuefische/ds-hands-on-ml/actions/workflows/workflow-02.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-hands-on-ml/actions/workflows/workflow-02.yml)
 # Hands on Machine Learning
 
 This repo contains notebooks explaining different machine learning techniques every Data Scientist should know. 
