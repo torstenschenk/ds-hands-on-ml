@@ -7,6 +7,9 @@ Notebook [Scaling & Hyperparameter Tuning](1_Scaling_Hyperparameter_Tuning.ipynb
 
 In the notebook [Exercise_Machine_Learning](2_Exercise_Machine_Learning.ipynb) you will have the chance to practice what you have seen in the previous notebooks, but first you will need to download the data from the database.
 
+In the BONUS notebook [Feature_engineering]
+(3_BONUS_Feature_Engineering.ipynb) you will have an example of the most common FE and their usage (imputation, OHE, binning, scaling, feature creation)
+
 
 ## Set up your Environment
 
